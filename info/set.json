@@ -1,0 +1,13 @@
+{
+  "id": "100-light-transparent",
+  "title": "100x60 light transparent",
+  "size": "100x60",
+  "logoArea": "86x46",
+  "type": "light",
+  "background": "transparent",
+  "sample": "prosieben.png",
+  "files": 11749,
+  "updated": "2027-01-02T12:04:23Z",
+  "source": "picons/picons + PiconBrowser/extra-logos",
+  "status": "active"
+}
